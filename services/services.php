@@ -29,7 +29,7 @@
 
             </div>
             <div class="des--sec1--div3">
-                <span class="des--span1">SERVICES</span>
+                <span class="des--span1" data-i18n="nav_services">SERVICES</span>
             </div>
         </div>
     </section>
@@ -41,8 +41,8 @@
     <section class="ser--sec1">
 
         <div class="ser--sec1--div1">
-            <div class="ser--sec1--div2">ABOUT US</div>
-            <div class="ser--sec1--div3">
+            <div class="ser--sec1--div2" data-i18n="ser_about_tag">ABOUT US</div>
+            <div class="ser--sec1--div3" data-i18n="footer_about_long">
                 KHK Tours is your gateway to unforgettable travel experiences in Sri Lanka and
                 beyond. With a passion
                 for adventure and a commitment to excellence, we offer carefully curated tours that showcase the
@@ -70,35 +70,35 @@
                 <div class="ser--sec2--container">
 
                     <div class="ser--sec4--div6">
-                        <span class="ser--sec4--span1">Islandwide Coverage</span>
-                        <span class="ser--sec4--span2">Explore every corner of Sri Lanka with our islandwide services.
+                        <span class="ser--sec4--span1" data-i18n="home_service1_title">Islandwide Coverage</span>
+                        <span class="ser--sec4--span2" data-i18n="ser_service1_desc">Explore every corner of Sri Lanka with our islandwide services.
                             From
                             vibrant cities to remote villages, we ensure seamless travel experiences wherever your
                             journey
                             takes you.</span>
                     </div>
                     <div class="ser--sec4--div6">
-                        <span class="ser--sec4--span1">Competitive Price</span>
-                        <span class="ser--sec4--span2">
+                        <span class="ser--sec4--span1" data-i18n="home_service2_title">Competitive Price</span>
+                        <span class="ser--sec4--span2" data-i18n="home_service2_desc">
                             Enjoy exceptional travel experiences at the best value. Our competitive pricing ensures
                             unforgettable journeys without compromising quality or comfort.</span>
                     </div>
                     <div class="ser--sec4--div6">
-                        <span class="ser--sec4--span1">24 h Service</span>
-                        <span class="ser--sec4--span2">
+                        <span class="ser--sec4--span1" data-i18n="home_service3_title">24 h Service</span>
+                        <span class="ser--sec4--span2" data-i18n="home_service3_desc">
                             We’re here for you around the clock! With our 24/7 service, you can count on seamless
                             support
                             and assistance anytime, anywhere during your journey.</span>
                     </div>
                     <div class="ser--sec4--div6">
-                        <span class="ser--sec4--span1">CUSTOMER FRIENDLY</span>
-                        <span class="ser--sec4--span2">
+                        <span class="ser--sec4--span1" data-i18n="ser_service4_title">CUSTOMER FRIENDLY</span>
+                        <span class="ser--sec4--span2" data-i18n="ser_service4_desc">
                             Your peace of mind is our priority!we’re here to provide reliable support and assistance
                             whenever you need it, making every moment of your journey effortless and stress-free.</span>
                     </div>
                     <div class="ser--sec4--div6">
-                        <span class="ser--sec4--span1">GURANTEED SERVICE</span>
-                        <span class="ser--sec4--span2">
+                        <span class="ser--sec4--span1" data-i18n="ser_service5_title">GURANTEED SERVICE</span>
+                        <span class="ser--sec4--span2" data-i18n="ser_service5_desc">
                             Guaranteed service you can trust! We're here to ensure smooth and hassle-free support
                             whenever you need us, every step of the way.</span>
                     </div>
@@ -128,11 +128,11 @@
         <div class="ser--sec3--div1">
             <div class="ser--sec3--div2">
                 <div class="ser--sec3--div3">
-                    <span class="ser--span1">Experience the Ultimate Safari Adventure with KHK Tours</span>
+                    <span class="ser--span1" data-i18n="ser_block1_title">Experience the Ultimate Safari Adventure with KHK Tours</span>
                     <div class="ser--sec3--div4"><img src="../resources/ser/vehi.jpg" class="ser--img1"></div>
 
                     <div class="ser--sec3--div5">
-                        <span class="ser--span2">
+                        <span class="ser--span2" data-i18n="ser_block1_desc">
                             Travel in style and comfort with KHK Tours. We provide a fleet of modern, well-maintained
                             vehicles to suit all your travel needs in Sri Lanka. From spacious vans for family trips to
                             luxury cars for a more premium experience, our vehicles are equipped with air-conditioning,
@@ -152,10 +152,10 @@
                 <br> -->
 
                 <div class="ser--sec3--div6">
-                    <br><span class="ser--span1">Comfortable and Reliable Vehicles for Your Journey with KHK Tours</span>
+                    <br><span class="ser--span1" data-i18n="ser_block2_title">Comfortable and Reliable Vehicles for Your Journey with KHK Tours</span>
                     <div class="ser--sec3--div4"><img src="../resources/ser/safari.jpg" class="ser--img1"></div>
                     <div class="ser--sec3--div5">
-                        <span class=" ser--span2">
+                        <span class=" ser--span2" data-i18n="ser_block2_desc">
                             Embark on an unforgettable safari experience with KHK Tours, where nature comes alive in the
                             heart of Sri Lanka’s stunning wilderness. Journey into the island’s most iconic national parks,
                             such as Yala, Udawalawe, Minneriya, and Wilpattu, and witness majestic wildlife in their natural
@@ -328,6 +328,8 @@
 
 
     <script src="services.js"></script>
+    <script src="lang.js"></script>
+    <script src="../lang/i18n.js"></script>
 </body>
 
 </html>

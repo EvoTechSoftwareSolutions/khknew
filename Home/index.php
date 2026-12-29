@@ -20,6 +20,18 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
     <!-- owl carousal links  -->
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16847617749">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-16847617749');
+</script>
+
 </head>
 
 <body>
@@ -47,9 +59,9 @@
                     <div class="item active">
                         <img src="../resources/carousel/1.jpg" alt="">
                         <div class="content">
-                            <p>elephants</p>
-                            <h2>Gentle Giants</h2>
-                            <p class="des">
+                            <p data-i18n="home_slide1_tag">elephants</p>
+                            <h2 data-i18n="home_slide1_title">Gentle Giants</h2>
+                            <p class="des" data-i18n="home_slide1_desc">
                                 Immerse yourself in the awe-inspiring presence of elephants, whether roaming freely in
                                 national parks or gathering at watering holes. These gentle giants are a cornerstone of
                                 Sri Lanka's wildlife heritage, offering a glimpse into the island’s rich natural
@@ -59,9 +71,9 @@
                     <div class="item">
                         <img src="../resources/carousel/2.jpg" alt="">
                         <div class="content">
-                            <p>leopard</p>
-                            <h2>Wildlife Wonders</h2>
-                            <p class="des">
+                            <p data-i18n="home_slide2_tag">leopard</p>
+                            <h2 data-i18n="home_slide2_title">Wildlife Wonders</h2>
+                            <p class="des" data-i18n="home_slide2_desc">
                                 Embark on a safari through the dense jungles of Sri Lanka, where you can encounter the
                                 majestic leopard, the island's apex predator. Witness its grace and power as it roams
                                 the wild, offering an unforgettable wildlife experience.</p>
@@ -70,9 +82,9 @@
                     <div class="item">
                         <img src="../resources/carousel/3.jpg" alt="">
                         <div class="content">
-                            <p>Nine Arches Bridge</p>
-                            <h2>Scenic Trails</h2>
-                            <p class="des">
+                            <p data-i18n="home_slide3_tag">Nine Arches Bridge</p>
+                            <h2 data-i18n="home_slide3_title">Scenic Trails</h2>
+                            <p class="des" data-i18n="home_slide3_desc">
                                 Marvel at the breathtaking Nine Arches Bridge in Ella, a stunning example of
                                 colonial-era engineering surrounded by lush tea plantations. This picturesque location
                                 is perfect for photography and serene nature walks.</p>
@@ -81,9 +93,9 @@
                     <div class="item">
                         <img src="../resources/carousel/4.jpg" alt="">
                         <div class="content">
-                            <p>stilt fishing</p>
-                            <h2>Coastal Traditions</h2>
-                            <p class="des">
+                            <p data-i18n="home_slide4_tag">stilt fishing</p>
+                            <h2 data-i18n="home_slide4_title">Coastal Traditions</h2>
+                            <p class="des" data-i18n="home_slide4_desc">
                                 Discover the timeless practice of stilt fishing along Sri Lanka’s southern coast.
                                 Observe local fishermen perched on slender poles as they skillfully catch fish, blending
                                 tradition with the beauty of the Indian Ocean.</p>
@@ -167,9 +179,9 @@
 
             <div class="sec2--div2">
 
-                <div class="sec2--div3">Ayubowan!</div>
-                <div class="sec2--div4">Welcome to Sri Lanka...</div><br>
-                <div class="sec2--div5">Sri Lanka, the Pearl of the Indian Ocean, is a land of breathtaking beauty and
+                <div class="sec2--div3" data-i18n="home_welcome_greet">Ayubowan!</div>
+                <div class="sec2--div4" data-i18n="home_welcome_sub">Welcome to Sri Lanka...</div><br>
+                <div class="sec2--div5" data-i18n="home_welcome_desc">Sri Lanka, the Pearl of the Indian Ocean, is a land of breathtaking beauty and
                     diverse experiences. From golden beaches and misty tea plantations to ancient temples and vibrant
                     wildlife, the island offers something for everyone. Explore UNESCO World Heritage Sites, enjoy
                     thrilling
@@ -193,11 +205,11 @@
         <div class="sec3--div1">
             <div class="sec3--div6">
                 <div class="sec3--div7">
-                    <div class="sec3--div2">About Us</div>
-                    <div class="sec3--div3">WHO WE ARE ?</div>
+                    <div class="sec3--div2" data-i18n="home_about_tag">About Us</div>
+                    <div class="sec3--div3" data-i18n="home_about_title">WHO WE ARE ?</div>
                 </div>
 
-                <div class="sec3--div4">KHK Tours is your gateway to unforgettable travel experiences in Sri Lanka and
+                <div class="sec3--div4" data-i18n="footer_about_long">KHK Tours is your gateway to unforgettable travel experiences in Sri Lanka and
                     beyond. With a passion
                     for adventure and a commitment to excellence, we offer carefully curated tours that showcase the
                     island’s rich heritage, stunning landscapes, and vibrant wildlife. Whether it’s exploring ancient
@@ -227,8 +239,8 @@
 
 
             <div class="sec4--div8">
-                <div class="sec4--div2">Our Services</div>
-                <div class="sec4--div3">WHY CHOOSE US?</div>
+                <div class="sec4--div2" data-i18n="home_services_tag">Our Services</div>
+                <div class="sec4--div3" data-i18n="home_services_title">WHY CHOOSE US?</div>
             </div>
             <div class="sec4--div9">
                 <div class="sec4--div4"><img src="../resources/serviceimg.png" class="serviceimg" alt=""></div>
@@ -237,21 +249,21 @@
                 <div class="container">
 
                     <div class="sec4--div6">
-                        <span class="sec4--span1">Islandwide Coverage</span>
-                        <span class="sec4--span2">Explore every corner of Sri Lanka with our islandwide services. From
+                        <span class="sec4--span1" data-i18n="home_service1_title">Islandwide Coverage</span>
+                        <span class="sec4--span2" data-i18n="home_service1_desc">Explore every corner of Sri Lanka with our islandwide services. From
                             vibrant cities to remote villages, we ensure seamless travel experiences wherever your
                             journey
                             takes you.</span>
                     </div>
                     <div class="sec4--div6">
-                        <span class="sec4--span1">Competitive Price</span>
-                        <span class="sec4--span2">
+                        <span class="sec4--span1" data-i18n="home_service2_title">Competitive Price</span>
+                        <span class="sec4--span2" data-i18n="home_service2_desc">
                             Enjoy exceptional travel experiences at the best value. Our competitive pricing ensures
                             unforgettable journeys without compromising quality or comfort.</span>
                     </div>
                     <div class="sec4--div6">
-                        <span class="sec4--span1">24 h Service</span>
-                        <span class="sec4--span2">
+                        <span class="sec4--span1" data-i18n="home_service3_title">24 h Service</span>
+                        <span class="sec4--span2" data-i18n="home_service3_desc">
                             We’re here for you around the clock! With our 24/7 service, you can count on seamless
                             support
                             and assistance anytime, anywhere during your journey.</span>
@@ -259,7 +271,7 @@
 
                 </div>
                 <div class="sec4--div10">
-                    <div class="sec4--div7"><a href="../services/services.php" class="sec4--button1">VIEW MORE</a></div>
+                    <div class="sec4--div7"><a href="../services/services.php" class="sec4--button1" data-i18n="btn_view_more">VIEW MORE</a></div>
                 </div>
             </div>
 
@@ -278,19 +290,19 @@
 
         <div class="sec5--div1">
             <div class="sec5--div2">
-                <div class="sec5--div3">Destinations</div>
+                <div class="sec5--div3" data-i18n="home_dest_tag">Destinations</div>
 
-                <div class="sec5--div4">POPULAR TOUR LOCATIONS</div>
+                <div class="sec5--div4" data-i18n="home_dest_title">POPULAR TOUR LOCATIONS</div>
 
             </div>
             <div class="container">
 
                 <div class="sec5--div7">
                     <div class="sec5--div8">
-                        <span class="sec5--span1">Sigiriya Rock Fortress</span>
+                        <span class="sec5--span1" data-i18n="home_dest_sigiriya_name">Sigiriya Rock Fortress</span>
                         <div class="sec5--div6"><img src="../resources/des/sigiriya.jpg" class="sec5--img1">
                         </div>
-                        <span class="sec5--span2">
+                        <span class="sec5--span2" data-i18n="home_dest_sigiriya_desc">
                             A 5th-century ancient fortress built on a massive rock column, Sigiriya features frescoes,
                             landscaped gardens, and an awe-inspiring view. It’s also referred to as the “Lion Rock” due
                             to the giant lion paws carved at the entrance.</span>
@@ -298,10 +310,10 @@
                 </div>
                 <div class="sec5--div7">
                     <div class="sec5--div8">
-                        <span class="sec5--span1">Temple of the Tooth</span>
+                        <span class="sec5--span1" data-i18n="home_dest_temple_name">Temple of the Tooth</span>
                         <div class="sec5--div6"><img src="../resources/des/dalada.jpg" class="sec5--img1">
                         </div>
-                        <span class="sec5--span2">
+                        <span class="sec5--span2" data-i18n="home_dest_temple_desc">
                             Located in Kandy, this temple houses the sacred tooth relic of Lord Buddha. It’s a revered
                             pilgrimage site for Buddhists and a UNESCO World Heritage Site with traditional Kandyan
                             architecture.</span>
@@ -309,9 +321,9 @@
                 </div>
                 <div class="sec5--div7">
                     <div class="sec5--div8">
-                        <span class="sec5--span1"> Yala National Park</span>
+                        <span class="sec5--span1" data-i18n="home_dest_yala_name"> Yala National Park</span>
                         <div class="sec5--div6"><img src="../resources/des/Yala.jpg" class="sec5--img1"></div>
-                        <span class="sec5--span2">
+                        <span class="sec5--span2" data-i18n="home_dest_yala_desc">
                             Known for the highest leopard concentration in the world, Yala also shelters elephants,
                             sloth bears, and bird species. Visitors enjoy safaris across its varied ecosystems.</span>
                     </div>
@@ -320,7 +332,7 @@
             </div>
 
             <div class="sec5--div9">
-                <a href="../destinations/des.php" class="sec5--button1">VIEW MORE</a>
+                <a href="../destinations/des.php" class="sec5--button1" data-i18n="btn_view_more">VIEW MORE</a>
             </div>
 
         </div>
@@ -328,9 +340,9 @@
 
         <div class="sec5--div10">
             <div class="sec5--div11">
-                <div class="sec5--div12">Destinations</div>
+                <div class="sec5--div12" data-i18n="home_dest_tag">Destinations</div>
 
-                <div class="sec5--div13">POPULAR TOUR LOCATIONS</div>
+                <div class="sec5--div13" data-i18n="home_dest_title">POPULAR TOUR LOCATIONS</div>
 
             </div>
 
@@ -343,8 +355,8 @@
                         <img src="../resources/des/seegiriya.png" class="sec5--img2">
                         <!-- </div> -->
                         <div class="sec5--div15">
-                            <span class="sec5--span3">Sigiriya Rock Fortress</span>
-                            <span class="sec5--span4">
+                            <span class="sec5--span3" data-i18n="home_dest_sigiriya_name">Sigiriya Rock Fortress</span>
+                            <span class="sec5--span4" data-i18n="home_dest_sigiriya_desc">
                                 A 5th-century ancient fortress built on a massive rock column, Sigiriya features
                                 frescoes,
                                 landscaped gardens, and an awe-inspiring view. It’s also referred to as the “Lion Rock”
@@ -357,8 +369,8 @@
                     <div class="sec5--div17">
 
                         <div class="sec5--div15">
-                            <span class="sec5--span3">Temple of the Tooth</span>
-                            <span class="sec5--span4">
+                            <span class="sec5--span3" data-i18n="home_dest_temple_name">Temple of the Tooth</span>
+                            <span class="sec5--span4" data-i18n="home_dest_temple_desc">
                                 Located in Kandy, this temple houses the sacred tooth relic of Lord Buddha. It’s a
                                 revered
                                 pilgrimage site for Buddhists and a UNESCO World Heritage Site with traditional Kandyan
@@ -370,8 +382,8 @@
                     <div class="sec5--div17">
                         <img src="../resources/des/yala.png" class="sec5--img2">
                         <div class="sec5--div15">
-                            <span class="sec5--span3">Yala National Park</span>
-                            <span class="sec5--span4">
+                            <span class="sec5--span3" data-i18n="home_dest_yala_name">Yala National Park</span>
+                            <span class="sec5--span4" data-i18n="home_dest_yala_desc">
                                 Known for the highest leopard concentration in the world, Yala also shelters elephants,
                                 sloth bears, and bird species. Visitors enjoy safaris across its varied
                                 ecosystems.</span>
@@ -379,7 +391,7 @@
                     </div>
 
 
-                    <div class="sec5--div10"><a href="../destinations/des.php" class="sec5--button1">VIEW MORE</a></div>
+                    <div class="sec5--div10"><a href="../destinations/des.php" class="sec5--button1" data-i18n="btn_view_more">VIEW MORE</a></div>
 
 
 
@@ -405,9 +417,9 @@
 
 
             <div class="sec6--div2">
-                <div class="sec6--div3">Tour packages</div>
+                <div class="sec6--div3" data-i18n="home_pkg_tag">Tour packages</div>
 
-                <div class="sec6--div4">PLAN YOUR TOUR WITH US</div>
+                <div class="sec6--div4" data-i18n="home_pkg_title">PLAN YOUR TOUR WITH US</div>
 
             </div>
             <div class="sec6--div6">
@@ -415,22 +427,22 @@
 
                 <div class="sec6--div7">
                     <div class="sec6--div8">
-                        <span class="sec6--span1">CITY TOURS</span>
-                        <span class="sec6--span2">Dive into the pulse of urban life with expert guides, exploring iconic
+                        <span class="sec6--span1" data-i18n="home_pkg_city_title">CITY TOURS</span>
+                        <span class="sec6--span2" data-i18n="home_pkg_city_desc">Dive into the pulse of urban life with expert guides, exploring iconic
                             landmarks, vibrant neighborhoods, and hidden gems. Immerse yourself in each destination's
                             unique culture, history, and local flavor, making every tour a journey of discovery and
                             delight.</span>
-                        <div class="sec6--div9"><a href="../tour/tourpack.php#city" class="sec6--button1">VIEW MORE</a></div>
+                        <div class="sec6--div9"><a href="../tour/tourpack.php#city" class="sec6--button1" data-i18n="btn_view_more">VIEW MORE</a></div>
                     </div>
 <br>
                     <hr class="sec6--hr1">
 <br>
                     <div class="sec6--div8">
-                        <span class="sec6--span1">SHUTTER TOURS</span>
-                        <span class="sec6--span2">Embark on unforgettable Shutter Tours with us and discover the vibrant
+                        <span class="sec6--span1" data-i18n="home_pkg_shutter_title">SHUTTER TOURS</span>
+                        <span class="sec6--span2" data-i18n="home_pkg_shutter_desc">Embark on unforgettable Shutter Tours with us and discover the vibrant
                             soul of each destination. From iconic landmarks to hidden gems, our expert guides ensure a
                             journey filled with exploration, learning, and memorable experiences.</span>
-                        <div class="sec6--div9"><a href="../tour/tourpack.php#shutter" class="sec6--button1">VIEW MORE</a></div>
+                        <div class="sec6--div9"><a href="../tour/tourpack.php#shutter" class="sec6--button1" data-i18n="btn_view_more">VIEW MORE</a></div>
                     </div>
 
                 </div>
@@ -460,9 +472,9 @@
 
             <div class="home--sec7--div1">
                 <div class="home--sec7--div2">
-                    <div class="home--sec7--div3">Testimonials</div>
+                    <div class="home--sec7--div3" data-i18n="home_test_tag">Testimonials</div>
 
-                    <div class="home--sec7--div4">WHAT MY CLIENT SAYS!</div>
+                    <div class="home--sec7--div4" data-i18n="home_test_title">WHAT MY CLIENT SAYS!</div>
 
                 </div>
 
@@ -476,7 +488,7 @@
                                     <i class="fa fa-quote-left"></i>
                                     <h2>Awesome Coding</h2>
                                 </div> -->
-                                <p>We had the pleasure of having Kosala as our driver while visiting Sri Lanka for two weeks. He was an excellent driver and made transportation across the country an easy, relaxing experience.I would highly recommend this company to anyone looking for transportation while visiting Sri Lanka.</p>
+                                <p data-i18n="home_test1_text">We had the pleasure of having Kosala as our driver while visiting Sri Lanka for two weeks. He was an excellent driver and made transportation across the country an easy, relaxing experience.I would highly recommend this company to anyone looking for transportation while visiting Sri Lanka.</p>
                                 <div class="ratings">
                                     <i class="fa-solid fa-star"></i>
                                     <i class="fa-solid fa-star"></i>
@@ -491,7 +503,7 @@
                                 </div>
                                 <div class="profile-desc">
                                     <span>Megan Shank</span>
-                                    <span>Netherlands</span>
+                                    <span data-i18n="country_netherlands">Netherlands</span>
                                 </div>
                             </div>
                         </div>
@@ -504,7 +516,7 @@
                                     <i class="fa fa-quote-left"></i>
                                     <h2>Awesome Coding</h2>
                                 </div> -->
-                                <p>Kosala provided great service during our trip through Sri Lanka! He took us quickly, safely and for a great price. If he couldn't make it himself, due to our last minute requests, he arranged another driver for us. It was extra nice that we could leave our things in the car if we made a stop along the way</p>
+                                <p data-i18n="home_test2_text">Kosala provided great service during our trip through Sri Lanka! He took us quickly, safely and for a great price. If he couldn't make it himself, due to our last minute requests, he arranged another driver for us. It was extra nice that we could leave our things in the car if we made a stop along the way</p>
                                 <div class="ratings">
                                     <i class="fa-solid fa-star"></i>
                                     <i class="fa-solid fa-star"></i>
@@ -519,7 +531,7 @@
                                 </div>
                                 <div class="profile-desc">
                                     <span>Anouk Van Heumen</span>
-                                    <span>Span</span>
+                                    <span data-i18n="country_spain">Span</span>
                                 </div>
                             </div>
                         </div>
@@ -532,7 +544,7 @@
                                     <i class="fa fa-quote-left"></i>
                                     <h2>Awesome Coding</h2>
                                 </div> -->
-                                <p>Our driver, Kosala was very knowledgeable and professional and took care of us throughout the trip. Very dedicated to the job.
+                                <p data-i18n="home_test3_text">Our driver, Kosala was very knowledgeable and professional and took care of us throughout the trip. Very dedicated to the job.
 
                                     We feel so blessed.
 
@@ -553,7 +565,7 @@
                                 </div>
                                 <div class="profile-desc">
                                     <span>Christine Hwee</span>
-                                    <span>Belgium</span>
+                                    <span data-i18n="country_belgium">Belgium</span>
                                 </div>
                             </div>
                         </div>
@@ -566,7 +578,7 @@
                                     <i class="fa fa-quote-left"></i>
                                     <h2>Awesome Coding</h2>
                                 </div> -->
-                                <p>I highly recommend Kosala! He’s kind and super professional! He was able to find me drivers very quickly, at any moment and they were all super nice!
+                                <p data-i18n="home_test4_text">I highly recommend Kosala! He’s kind and super professional! He was able to find me drivers very quickly, at any moment and they were all super nice!
                                     Thanks for everything Kosala :)</p>
                                 <div class="ratings">
                                     <i class="fa-solid fa-star"></i>
@@ -582,7 +594,7 @@
                                 </div>
                                 <div class="profile-desc">
                                     <span>Millena Araujio</span>
-                                    <span>France</span>
+                                    <span data-i18n="country_france">France</span>
                                 </div>
                             </div>
                         </div>
@@ -595,7 +607,7 @@
                                     <i class="fa fa-quote-left"></i>
                                     <h2>Awesome Coding</h2>
                                 </div> -->
-                                <p>A time we will never forget, Kosala took us everywhere safely and showed us the most beautiful things. He is super sweet and helpful, and listened to all our wishes. See you again soon in SL 🥰 …</p>
+                                <p data-i18n="home_test5_text">A time we will never forget, Kosala took us everywhere safely and showed us the most beautiful things. He is super sweet and helpful, and listened to all our wishes. See you again soon in SL 🥰 …</p>
                                 <div class="ratings">
                                     <i class="fa-solid fa-star"></i>
                                     <i class="fa-solid fa-star"></i>
@@ -610,7 +622,7 @@
                                 </div>
                                 <div class="profile-desc">
                                     <span>Danysha Weerasuriya</span>
-                                    <span>Netherlands</span>
+                                    <span data-i18n="country_netherlands">Netherlands</span>
                                 </div>
                             </div>
                         </div>
@@ -623,7 +635,7 @@
                                     <i class="fa fa-quote-left"></i>
                                     <h2>Awesome Coding</h2>
                                 </div> -->
-                                <p>We had a wonderful tour in Sri Lanka, we were guided by Kosala. Who knows how to find all the beautiful places in Sri Lanka, in addition to the best and most reliable tour guide, I have also gained a good friend.</p>
+                                <p data-i18n="home_test6_text">We had a wonderful tour in Sri Lanka, we were guided by Kosala. Who knows how to find all the beautiful places in Sri Lanka, in addition to the best and most reliable tour guide, I have also gained a good friend.</p>
                                 <div class="ratings">
                                     <i class="fa-solid fa-star"></i>
                                     <i class="fa-solid fa-star"></i>
@@ -638,7 +650,7 @@
                                 </div>
                                 <div class="profile-desc">
                                     <span>Dylano Weerasuriya</span>
-                                    <span>Netherlands</span>
+                                    <span data-i18n="country_netherlands">Netherlands</span>
                                 </div>
                             </div>
                         </div>
@@ -797,6 +809,8 @@
     <script src="../Header/header.js"></script>
 
     <script src="script.js"></script>
+    <script src="lang.js"></script>
+    <script src="../lang/i18n.js"></script>
 </body>
 
 </html>

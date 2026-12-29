@@ -1,0 +1,17 @@
+window.KHK_I18N_FOOTER = {
+    en: {
+        footer_about_long: "KHK Tours is your gateway to unforgettable travel experiences in Sri Lanka and beyond. With a passion for adventure and a commitment to excellence, we offer carefully curated tours that showcase the island\u2019s rich heritage, stunning landscapes, and vibrant wildlife. Whether it\u2019s exploring ancient ruins, embarking on thrilling safaris, or unwinding on pristine beaches, our expert team ensures every journey is seamless, personalized, and memorable. At KHK Tours, we turn your travel dreams into reality, delivering exceptional service and creating stories you'll cherish for a lifetime.",
+        footer_about_short: "At KHK Tours, we create unforgettable journeys through the vibrant landscapes and rich culture of Sri Lanka. Whether you\u2019re seeking adventure, relaxation, or cultural exploration, our personalized travel packages cater to your unique interests.<br><br>Let us turn your dream getaway into reality with expert guidance, seamless planning, and authentic experiences.",
+        footer_copyright: "Copyright © 2027 All Rights Reserved by"
+    },
+    nl: {
+        footer_about_long: "KHK Tours is uw poort naar onvergetelijke reiservaringen in Sri Lanka en daarbuiten. Met een passie voor avontuur en een streven naar uitmuntendheid bieden wij zorgvuldig samengestelde reizen die het rijke erfgoed, de adembenemende landschappen en de levendige natuur van het eiland tonen. Of u nu oude ruïnes verkent, op een spannende safari gaat of ontspant op ongerepte stranden, ons deskundige team zorgt ervoor dat elke reis moeiteloos, persoonlijk en onvergetelijk verloopt. Bij KHK Tours maken wij uw reisdromen werkelijkheid met uitstekende service en verhalen die u voor altijd zult koesteren.",
+        footer_about_short: "Bij KHK Tours creëren wij onvergetelijke reizen door de levendige landschappen en de rijke cultuur van Sri Lanka. Of u nu op zoek bent naar avontuur, ontspanning of culturele verkenning, onze persoonlijke reispakketten sluiten aan bij uw unieke interesses.<br><br>Laat ons uw droomreis werkelijkheid maken met deskundige begeleiding, een naadloze planning en authentieke ervaringen.",
+        footer_copyright: "Copyright © 2027 Alle rechten voorbehouden aan"
+    },
+    de: {
+        footer_about_long: "KHK Tours ist Ihr Tor zu unvergesslichen Reiseerlebnissen in Sri Lanka und darüber hinaus. Mit Leidenschaft für Abenteuer und dem Streben nach Exzellenz bieten wir sorgfältig zusammengestellte Touren, die das reiche kulturelle Erbe, die atemberaubenden Landschaften und die lebendige Tierwelt der Insel zeigen. Ob Sie antike Ruinen erkunden, an aufregenden Safaris teilnehmen oder an unberührten Stränden entspannen \u2013 unser erfahrenes Team sorgt dafür, dass jede Reise reibungslos, persönlich und unvergesslich verläuft. Bei KHK Tours machen wir Ihre Reiseträume wahr und schaffen mit außergewöhnlichem Service Geschichten, die Sie ein Leben lang in Erinnerung behalten werden.",
+        footer_about_short: "Bei KHK Tours gestalten wir unvergessliche Reisen durch die lebendigen Landschaften und die reiche Kultur Sri Lankas. Ob Sie Abenteuer, Erholung oder kulturelle Entdeckungen suchen \u2013 unsere individuellen Reisepakete sind auf Ihre persönlichen Interessen zugeschnitten.<br><br>Lassen Sie uns Ihre Traumreise mit fachkundiger Beratung, reibungsloser Planung und authentischen Erlebnissen wahr werden lassen.",
+        footer_copyright: "Copyright © 2027 Alle Rechte vorbehalten von"
+    }
+};

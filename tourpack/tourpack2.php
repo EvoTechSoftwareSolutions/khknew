@@ -37,7 +37,7 @@
 
         </div>
         <div class="des--sec1--div3">
-            <span class="des--span1">TOURS PACKAGES</span>
+            <span class="des--span1" data-i18n="nav_tour_packages">TOURS PACKAGES</span>
         </div>
     </div>
 </section>
@@ -49,8 +49,8 @@
 
     <section class="tourpack2-sec1">
         <div class="home--sec4--div1">
-            <span class="home--sec4--div1--heading1">TOUR PACKAGES</span><br><br>
-            <span class="home--sec4--div1--heading2">4-Day Packages</span>
+            <span class="home--sec4--div1--heading1" data-i18n="nav_tour_packages">TOUR PACKAGES</span><br><br>
+            <span class="home--sec4--div1--heading2" data-i18n="group_4day">4-Day Packages</span>
         </div>
 
         <!-- <div class="home--sec4--div2"> -->
@@ -61,8 +61,8 @@
                     <img src="../resources/des/Colombo.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content20">
-                    <span class="card1--heading1">Package 1 : Cultural Escape</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_1_title">Package 1 : Cultural Escape</span>
+                    <span class="card1--heading2" data-i18n="tp2_1_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>Discover Sri Lanka’s rich cultural heritage with a blend of ancient temples, historic sites, and breathtaking landscapes.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -85,15 +85,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(20);" id="card--showMore20">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(20);" id="card--showLess20" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(20);" id="card--showMore20"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(20);" id="card--showLess20" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
 
             </article>
@@ -103,8 +102,8 @@
                     <img src="../resources/des/dalada.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content21">
-                    <span class="card1--heading1">Package 2 : Scenic Adventure</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_2_title">Package 2 : Scenic Adventure</span>
+                    <span class="card1--heading2" data-i18n="tp2_2_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>A picturesque journey through Sri Lanka’s scenic landscapes, including lush tea plantations and serene mountain peaks.</li> <br>
                             <!-- <li><b>Travel Plan&nbsp;:&nbsp;</b></li> -->
@@ -127,15 +126,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(21);" id="card--showMore21">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(21);" id="card--showLess21" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(21);" id="card--showMore21"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(21);" id="card--showLess21" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -144,8 +142,8 @@
                     <img src="../resources/des/Pinnawala Elephant Orphanage.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content22">
-                    <span class="card1--heading1">Package 3 : Wildlife and Nature</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_3_title">Package 3 : Wildlife and Nature</span>
+                    <span class="card1--heading2" data-i18n="tp2_3_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>Explore the natural beauty of Sri Lanka’s wildlife, including safaris and visits to ancient temples and scenic parks.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -169,15 +167,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(22);" id="card--showMore22">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(22);" id="card--showLess22" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(22);" id="card--showMore22"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(22);" id="card--showLess22" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -187,8 +184,8 @@
                     <img src="../resources/des/Bentota Beach.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content23">
-                    <span class="card1--heading1">Package 4 : Beach Bliss</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_4_title">Package 4 : Beach Bliss</span>
+                    <span class="card1--heading2" data-i18n="tp2_4_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>Relax on Sri Lanka’s beautiful beaches, with cultural and adventure experiences along the way.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -212,15 +209,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(23);" id="card--showMore23">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(23);" id="card--showLess23" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(23);" id="card--showMore23"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(23);" id="card--showLess23" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -230,8 +226,8 @@
                     <img src="../resources/des/Nuwara Eliya.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content24">
-                    <span class="card1--heading1"> Kandy - Nuwara-Eliya - Colombo Tour</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_5_title"> Kandy - Nuwara-Eliya - Colombo Tour</span>
+                    <span class="card1--heading2" data-i18n="tp2_5_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>The first two days will be spent in Kandy, capturing the UNESCO Highlight – The Temple of the Tooth – and a visit to Hanuman Kovil, before heading to the misty slopes of Nuwara Eliya, where you will experience Tea Plantation and Tea Factory visits. Nuwara Eliya City Tour will wow you with a drive-through of Little England and a visit to Seetha Amman Temple. On your final day, you will be taken to Colombo for a spectacular city tour that includes architecture, temples, and other sights. In addition, you will experience an exhilarating shopping spree in Colombo’s biggest city malls.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -314,15 +310,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(24);" id="card--showMore24">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(24);" id="card--showLess24" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(24);" id="card--showMore24"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(24);" id="card--showLess24" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -333,7 +328,7 @@
         <!-- </div> -->
 
         <div class="home--sec4--div1">
-            <span class="home--sec4--div1--heading2">7-Day Packages</span>
+            <span class="home--sec4--div1--heading2" data-i18n="group_7day">7-Day Packages</span>
         </div>
         <div class="cardContainer">
 
@@ -342,8 +337,8 @@
                     <img src="../resources/des/Ancient City of Polonnaruwa.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content25">
-                    <span class="card1--heading1">Package 1 : Cultural Wonders </span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_6_title">Package 1 : Cultural Wonders </span>
+                    <span class="card1--heading2" data-i18n="tp2_6_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b> Immerse yourself in Sri Lanka's rich cultural history, ancient ruins, sacred temples, and scenic train journeys. </li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -370,15 +365,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(25);" id="card--showMore25">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(25);" id="card--showLess25" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(25);" id="card--showMore25"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(25);" id="card--showLess25" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -388,8 +382,8 @@
                     <img src="../resources/des/Gregory Lake.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content26">
-                    <span class="card1--heading1"> Package 2: Adventure and Wildlife</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_7_title"> Package 2: Adventure and Wildlife</span>
+                    <span class="card1--heading2" data-i18n="tp2_7_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b> A thrilling adventure of rafting, trekking, safaris, and beach relaxation in Sri Lanka’s diverse landscapes. </li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -415,15 +409,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(26);" id="card--showMore26">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(26);" id="card--showLess26" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(26);" id="card--showMore26"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(26);" id="card--showLess26" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -432,8 +425,8 @@
                     <img src="../resources/des/Mirissa Beach.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content27">
-                    <span class="card1--heading1">Package 3: Beach and Wellness</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_8_title">Package 3: Beach and Wellness</span>
+                    <span class="card1--heading2" data-i18n="tp2_8_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>Relax on stunning beaches, explore ancient landmarks, and rejuvenate in serene surroundings.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -460,15 +453,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(27);" id="card--showMore27">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(27);" id="card--showLess27" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(27);" id="card--showMore27"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(27);" id="card--showLess27" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -476,11 +468,11 @@
 
             <article class="productCard">
                 <div class="productCard--img">
-                    <img src="../resources/des/train.jpg" class="card1">
+                    <img src="../resources/des/safari.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content28">
-                    <span class="card1--heading1"> Package 4: Scenic Exploration</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_9_title"> Package 4: Scenic Exploration</span>
+                    <span class="card1--heading2" data-i18n="tp2_9_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>A perfect blend of cultural exploration, scenic train rides, and beachside relaxation.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -507,12 +499,12 @@
                         </ul>
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(28);" id="card--showMore28">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(28);" id="card--showLess28" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(28);" id="card--showMore28"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(28);" id="card--showLess28" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -529,7 +521,7 @@
 
             <!-- <div class="tourpack-mid"> -->
             <div class="home--sec4--div1">
-                <span class="home--sec4--div1--heading2">10-Day Tour Packages</span>
+                <span class="home--sec4--div1--heading2" data-i18n="group_10day">10-Day Tour Packages</span>
             </div>
             <div class="cardContainer">
                 <article class="productCard">
@@ -537,9 +529,9 @@
                         <img src="../resources/des/sigiriya.jpg" class="card1">
                     </div>
                     <div class="productCard--content collapse" id="card--content29">
-                        <span class="card1--heading1">Package 1: Heritage and Wildlife</span>
-                        <span class="card1--heading2">
-                            <ul>
+                        <span class="card1--heading1" data-i18n="tp2_10_title">Package 1: Heritage and Wildlife</span>
+                        <span class="card1--heading2" data-i18n="tp2_10_body">
+                        <ul>
                                 <li><b>Experience&nbsp;:&nbsp;</b> Explore Sri Lanka's ancient cities, sacred sites, and diverse wildlife while enjoying stunning landscapes. </li> <br>
                                 <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
                             </ul>
@@ -567,14 +559,14 @@
                                 <li>Water bottle</li>
 
                             </ul>
-                        </span>
+                    </span>
                         <div class="button--card">
-                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                         </div>
                     </div>
                     <div class="todo--readmoreRow">
-                        <button class="todo--readmore" onclick="readmore(29);" id="card--showMore29">Read&nbsp;More&nbsp;&#11167;</button>
-                        <button class="todo--readmore" onclick="readless(29);" id="card--showLess29" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                        <button class="todo--readmore" onclick="readmore(29);" id="card--showMore29"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                        <button class="todo--readmore" onclick="readless(29);" id="card--showLess29" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                     </div>
                 </article>
                 <article class="productCard">
@@ -582,9 +574,9 @@
                         <img src="../resources/des/Minneriya National Park.jpg" class="card1">
                     </div>
                     <div class="productCard--content collapse" id="card--content30">
-                        <span class="card1--heading1">Package 2: Scenic Retreat </span>
-                        <span class="card1--heading2">
-                            <ul>
+                        <span class="card1--heading1" data-i18n="tp2_11_title">Package 2: Scenic Retreat </span>
+                        <span class="card1--heading2" data-i18n="tp2_11_body">
+                        <ul>
                                 <li><b>Experience&nbsp;:&nbsp;</b> Immerse yourself in Sri Lanka’s breathtaking landscapes, from misty mountains to sunny beaches. </li> <br>
                                 <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
                             </ul>
@@ -612,15 +604,14 @@
                                 <li>Water bottle</li>
 
                             </ul>
-
-                        </span>
+                    </span>
                         <div class="button--card">
-                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                         </div>
                     </div>
                     <div class="todo--readmoreRow">
-                        <button class="todo--readmore" onclick="readmore(30);" id="card--showMore30">Read&nbsp;More&nbsp;&#11167;</button>
-                        <button class="todo--readmore" onclick="readless(30);" id="card--showLess30" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                        <button class="todo--readmore" onclick="readmore(30);" id="card--showMore30"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                        <button class="todo--readmore" onclick="readless(30);" id="card--showLess30" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                     </div>
                 </article>
 
@@ -631,9 +622,9 @@
                         <img src="../resources/des/mirissa.jpg" class="card1">
                     </div>
                     <div class="productCard--content collapse" id="card--content31">
-                        <span class="card1--heading1">Package 3: Wellness and Beaches</span>
-                        <span class="card1--heading2">
-                            <ul>
+                        <span class="card1--heading1" data-i18n="tp2_12_title">Package 3: Wellness and Beaches</span>
+                        <span class="card1--heading2" data-i18n="tp2_12_body">
+                        <ul>
                                 <li><b>Experience&nbsp;:&nbsp;</b> Rejuvenate with serene wellness experiences and unwind on pristine beaches. </li> <br>
                                 <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
                             </ul>
@@ -661,15 +652,14 @@
                                 <li>Water bottle</li>
 
                             </ul>
-
-                        </span>
+                    </span>
                         <div class="button--card">
-                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                         </div>
                     </div>
                     <div class="todo--readmoreRow">
-                        <button class="todo--readmore" onclick="readmore(31);" id="card--showMore31">Read&nbsp;More&nbsp;&#11167;</button>
-                        <button class="todo--readmore" onclick="readless(31);" id="card--showLess31" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                        <button class="todo--readmore" onclick="readmore(31);" id="card--showMore31"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                        <button class="todo--readmore" onclick="readless(31);" id="card--showLess31" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                     </div>
                 </article>
 
@@ -680,9 +670,9 @@
                         <img src="../resources/des/wildlife.jpg" class="card1">
                     </div>
                     <div class="productCard--content collapse" id="card--content32">
-                        <span class="card1--heading1"> Package 4: Ultimate Adventure</span>
-                        <span class="card1--heading2">
-                            <ul>
+                        <span class="card1--heading1" data-i18n="tp2_13_title"> Package 4: Ultimate Adventure</span>
+                        <span class="card1--heading2" data-i18n="tp2_13_body">
+                        <ul>
                                 <li><b>Experience&nbsp;:&nbsp;</b> Adrenaline-filled adventures paired with stunning wildlife safaris and beach retreats. </li> <br>
                                 <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
                             </ul>
@@ -710,15 +700,14 @@
                                 <li>Water bottle</li>
 
                             </ul>
-
-                        </span>
+                    </span>
                         <div class="button--card">
-                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                            <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                         </div>
                     </div>
                     <div class="todo--readmoreRow">
-                        <button class="todo--readmore" onclick="readmore(32);" id="card--showMore32">Read&nbsp;More&nbsp;&#11167;</button>
-                        <button class="todo--readmore" onclick="readless(32);" id="card--showLess32" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                        <button class="todo--readmore" onclick="readmore(32);" id="card--showMore32"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                        <button class="todo--readmore" onclick="readless(32);" id="card--showLess32" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                     </div>
                 </article>
 
@@ -731,7 +720,7 @@
 
 
         <div class="home--sec4--div1">
-            <span class="home--sec4--div1--heading2">13-Day Packages</span>
+            <span class="home--sec4--div1--heading2" data-i18n="group_13day">13-Day Packages</span>
         </div>
         <div class="cardContainer">
             <article class="productCard">
@@ -739,8 +728,8 @@
                     <img src="../resources/des/srilanka.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content33">
-                    <span class="card1--heading1">Package 1: Comprehensive Sri Lanka Exploration </span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_14_title">Package 1: Comprehensive Sri Lanka Exploration </span>
+                    <span class="card1--heading2" data-i18n="tp2_14_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b> A complete Sri Lankan adventure, from ancient temples and city tours to wildlife safaris and beach retreats.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -774,15 +763,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(33);" id="card--showMore33">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(33);" id="card--showLess33" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(33);" id="card--showMore33"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(33);" id="card--showLess33" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -793,8 +781,8 @@
                     <img src="../resources/des/tea.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content34">
-                    <span class="card1--heading1"> Package 2: Cultural and Scenic Highlights</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_15_title"> Package 2: Cultural and Scenic Highlights</span>
+                    <span class="card1--heading2" data-i18n="tp2_15_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b> Explore Sri Lanka’s rich culture and scenic beauty, from ancient ruins to lush tea plantations. </li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -830,12 +818,12 @@
                         </ul>
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(34);" id="card--showMore34">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(34);" id="card--showLess34" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(34);" id="card--showMore34"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(34);" id="card--showLess34" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
             <article class="productCard">
@@ -843,8 +831,8 @@
                     <img src="../resources/des/wild.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content35">
-                    <span class="card1--heading1">Package 3: Wildlife and Coastal Delights </span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_16_title">Package 3: Wildlife and Coastal Delights </span>
+                    <span class="card1--heading2" data-i18n="tp2_16_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b>Delve into Sri Lanka’s wildlife and coastlines, from safaris to stunning beaches.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -878,15 +866,14 @@
                             <li>Water bottle</li>
 
                         </ul>
-
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(35);" id="card--showMore35">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(35);" id="card--showLess35" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(35);" id="card--showMore35"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(35);" id="card--showLess35" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -895,8 +882,8 @@
                     <img src="../resources/des/kithulgala.jpg" class="card1">
                 </div>
                 <div class="productCard--content collapse" id="card--content36">
-                    <span class="card1--heading1"> Package 4: Adventure and Relaxation</span>
-                    <span class="card1--heading2">
+                    <span class="card1--heading1" data-i18n="tp2_17_title"> Package 4: Adventure and Relaxation</span>
+                    <span class="card1--heading2" data-i18n="tp2_17_body">
                         <ul>
                             <li><b>Experience&nbsp;:&nbsp;</b> For the adventurous spirit who seeks both action and relaxation in Sri Lanka’s stunning landscapes.</li> <br>
                             <li><b>Travel Plan&nbsp;:&nbsp;</b></li>
@@ -932,12 +919,12 @@
                         </ul>
                     </span>
                     <div class="button--card">
-                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78">BOOK&nbsp;NOW</a>
+                        <a href="https://api.whatsapp.com/send?phone=94773614654" class="button-78"><span data-i18n="btn_book_now">BOOK&nbsp;NOW</span></a>
                     </div>
                 </div>
                 <div class="todo--readmoreRow">
-                    <button class="todo--readmore" onclick="readmore(36);" id="card--showMore36">Read&nbsp;More&nbsp;&#11167;</button>
-                    <button class="todo--readmore" onclick="readless(36);" id="card--showLess36" hidden>Show&nbsp;Less&nbsp;&#11165;</button>
+                    <button class="todo--readmore" onclick="readmore(36);" id="card--showMore36"><span data-i18n="btn_read_more">Read&nbsp;More&nbsp;&#11167;</span></button>
+                    <button class="todo--readmore" onclick="readless(36);" id="card--showLess36" hidden><span data-i18n="btn_show_less">Show&nbsp;Less&nbsp;&#11165;</span></button>
                 </div>
             </article>
 
@@ -971,6 +958,8 @@
     <script src="../Footer/footer.js"></script>
     <script src="../tourpack/tourpack2.js"></script>
     <script src="../tour/tourpack.js"></script>
+    <script src="lang.js"></script>
+    <script src="../lang/i18n.js"></script>
 </body>
 
 </html>

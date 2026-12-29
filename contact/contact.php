@@ -32,7 +32,7 @@
 
             </div>
             <div class="des--sec1--div3">
-                <span class="des--span1">CONTACT US</span>
+                <span class="des--span1" data-i18n="nav_contact">CONTACT US</span>
             </div>
         </div>
     </section>
@@ -48,13 +48,13 @@
                     <div class="contact--sec2--div3">
                         <div class="contact--sec2--div4">
                             <div class="contact--sec2--div5">
-                                <span class="contatct--sec2--txt4">Contact Us</span>
+                                <span class="contatct--sec2--txt4" data-i18n="contact_tag">Contact Us</span>
                             </div>
                             <div class="contact--sec2--div5">
-                                <span class="contatct--sec2--txt1">GET IN TOUCH</span>
+                                <span class="contatct--sec2--txt1" data-i18n="contact_title">GET IN TOUCH</span>
                             </div>
                             <div class="contact--sec2--div6">
-                                <span class="contatct--sec2--txt2">
+                                <span class="contatct--sec2--txt2" data-i18n="contact_intro">
                                     Your dream journey begins here! At KHK Tours, we believe that every traveler deserves a seamless and unforgettable experience, and we're here to make that happen. Whether you're ready to book your next adventure, seeking advice on destinations, or just have a few questions about our services, our dedicated team is here to assist you every step of the way.
                                     <br />
                                     From choosing the perfect itinerary to answering all your queries, we take pride in providing personalized guidance that caters to your unique travel needs. No question is too small, and no detail is overlooked – we’re committed to ensuring your trip is as smooth and enjoyable as possible.Reach out to us through your preferred method – call, email, or message – and let’s start crafting an adventure tailored just for you. With KHK Tours, your journey is more than just a trip; it’s a collection of unforgettable memories waiting to unfold. We look forward to hearing from you and making your travel dreams a reality!
@@ -62,7 +62,7 @@
                             </div>
                             <div class="contact--sec2--div7">
                                 <div class="contact--sec2--divExtra">
-                                    <a href="tel:+94 77 798 5644" class="contact--icon--row">
+                                    <a href="tel:+94 77 361 4654" class="contact--icon--row">
                                         <div class="contact--sec2--div8--img">
                                             <img src="../resources/contact/telephone.png" class="contact--img--icon">
                                         </div>
@@ -96,7 +96,7 @@
                                             class="contact--img--icon"></a>
                                 </div>
                                 <div class="contact--sec2--div8--img">
-                                    <a href="https://www.instagram.com/khktrours?igsh=MTRzYmtsbWc0bDVtMQ==" class="contact--icon--row"><img src="../resources/contact/instagram.png"
+                                    <a href="https://www.instagram.com/khktours/" class="contact--icon--row"><img src="../resources/contact/instagram.png"
                                             class="contact--img--icon"></a>
                                 </div>
                                 <div class="contact--sec2--div8--img">
@@ -104,7 +104,7 @@
                                             class="contact--img--icon"></a>
                                 </div>
                                 <div class="contact--sec2--div8--img">
-                                    <a href="#" class="contact--icon--row"><img src="../resources/contact/tripadvisor.png"
+                                    <a href="https://www.tripadvisor.com/Profile/transportsrianka" class="contact--icon--row"><img src="../resources/contact/tripadvisor.png"
                                             class="contact--img--icon"></a>
                                 </div>
                             </div>
@@ -116,7 +116,7 @@
                             <div class="contact--sec2--div13">
                                 <div class="contact--sec2--div14">
                                     <div class="contact--sec2--div15">
-                                        <span class="contatct--sec2--txt5">WRITE A MESSSAGE</span>
+                                        <span class="contatct--sec2--txt5" data-i18n="contact_write_msg">WRITE A MESSSAGE</span>
                                     </div>
                                     <!-- <div class="contact--sec2--div16">
                                         <span class="contatct--sec2--txt6">Send us a message at Sri Lanka tour Experts
@@ -130,33 +130,33 @@
                                 <div class="contact--sec2--div17">
                                     <div class="contact--sec2--div18">
                                         <div class="contact--sec2--div19">
-                                            <span class="contatct--sec2--txt7">First Name</span>
+                                            <span class="contatct--sec2--txt7" data-i18n="contact_first_name">First Name</span>
                                             <input type="text" class="contact--txtfield" id="fname">
                                         </div>
                                         <div class="contact--sec2--div19">
-                                            <span class="contatct--sec2--txt7">Last Name</span>
+                                            <span class="contatct--sec2--txt7" data-i18n="contact_last_name">Last Name</span>
                                             <input type="text" class="contact--txtfield" id="lname">
                                         </div>
                                     </div>
                                     <div class="contact--sec2--div23">
                                         <div class="contact--sec2--div19">
-                                            <span class="contatct--sec2--txt7">Contact Number</span>
+                                            <span class="contatct--sec2--txt7" data-i18n="contact_number">Contact Number</span>
                                             <input type="text" class="contact--txtfield" id="phone" maxlength="16">
                                         </div>
                                         <div class="contact--sec2--div19">
-                                            <span class="contatct--sec2--txt7">Email</span>
+                                            <span class="contatct--sec2--txt7" data-i18n="contact_email">Email</span>
                                             <input type="text" class="contact--txtfield" id="email">
                                         </div>
                                     </div>
                                     <div class="contact--sec2--div23">
                                         <div class="contact--sec2--div21">
-                                            <span class="contatct--sec2--txt7">Message</span>
+                                            <span class="contatct--sec2--txt7" data-i18n="contact_message">Message</span>
                                             <textarea class="contact--txtarea" id="message"></textarea>
                                         </div>
                                     </div>
                                     <div class="contact--sec2--div23">
                                         <div class="contact--sec2--divbtn">
-                                            <button class="contatct--button" id="sub_btn" onclick="send();">Send Message</button>
+                                            <button class="contatct--button" id="sub_btn" onclick="send();" data-i18n="contact_send">Send Message</button>
                                         </div>
                                     </div>
                                 </div>
@@ -185,6 +185,8 @@
     <script src="../Header/header.js"></script>
     <script src="../Footer/footer.js"></script>
     <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="lang.js"></script>
+    <script src="../lang/i18n.js"></script>
 
 </body>
 

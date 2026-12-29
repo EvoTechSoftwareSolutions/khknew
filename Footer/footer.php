@@ -25,7 +25,7 @@
                     </div>
 
                     <div>
-                        <a href="https://www.instagram.com/khktrours?igsh=MTRzYmtsbWc0bDVtMQ=="><img src="../resources/socialicon/instagram (1).png" class="footer--logo2"></a>
+                        <a href="https://www.instagram.com/khktours/"><img src="../resources/socialicon/instagram (1).png" class="footer--logo2"></a>
                     </div>
 
                     <div>
@@ -33,11 +33,11 @@
                     </div>
 
                     <div>
-                        <a href="#"><img src="../resources/socialicon/tripadvisor (1).png" class="footer--logo2"></a>
+                        <a href="https://www.tripadvisor.com/Profile/transportsrianka"><img src="../resources/socialicon/tripadvisor (1).png" class="footer--logo2"></a>
                     </div>
                 </div>
                 <div class="footer--sec1--div5">
-                    <span class="header--span1">
+                    <span class="header--span1" data-i18n="footer_about_long">
                         KHK Tours is your gateway to unforgettable travel experiences in Sri Lanka and
                         beyond. With a passion
                         for adventure and a commitment to excellence, we offer carefully curated tours that showcase the
@@ -49,7 +49,7 @@
                         is seamless, personalized, and memorable. At KHK Tours, we turn your travel dreams into reality,
                         delivering exceptional service and creating stories you'll cherish for a lifetime.
                     </span>
-                    <span class="header--span3">
+                    <span class="header--span3" data-i18n="footer_about_short">
                         At KHK Tours, we create unforgettable journeys through the vibrant landscapes and rich culture of Sri Lanka. Whether you’re seeking adventure, relaxation, or cultural exploration, our personalized travel packages cater to your unique interests.
 
                         Let us turn your dream getaway into reality with expert guidance, seamless planning, and authentic experiences.
@@ -57,11 +57,11 @@
                 </div>
 
                 <div class="footer--sec1--div6">
-                    <a href="../Home/index.php" class="header--span2">HOME</a>
-                    <a href="../services/services.php" class="header--span2">OUR SERVICES</a>
-                    <a href="../destinations/des.php" class="header--span2">DESTINATIONS</a>
-                    <a href="../tour/tourpack.php" class="header--span2">TOUR PACKAGES</a>
-                    <a href="../contact/contact.php" class="header--span2">CONTACT US</a>
+                    <a href="../Home/index.php" class="header--span2" data-i18n="nav_home">HOME</a>
+                    <a href="../services/services.php" class="header--span2" data-i18n="nav_services">OUR SERVICES</a>
+                    <a href="../destinations/des.php" class="header--span2" data-i18n="nav_destinations">DESTINATIONS</a>
+                    <a href="../tour/tourpack.php" class="header--span2" data-i18n="nav_tour_packages">TOUR PACKAGES</a>
+                    <a href="../contact/contact.php" class="header--span2" data-i18n="nav_contact">CONTACT US</a>
                 </div>
 
 
@@ -74,7 +74,7 @@
 
         </div>
         <div class="footer--sec1--div7">
-            <span class="footer--span4">Copyright © 2025 All Rights Reserved by 
+            <span class="footer--span4"><span data-i18n="footer_copyright">Copyright © 2027 All Rights Reserved by</span>
                 <a href="https://evotechsoftwaresolutions.com" class="footer--span44">
                     Evon Technologies Software Solutions.
                 </a>
@@ -90,6 +90,7 @@
 
 
     <script src="../Footer/footer.js"></script>
+    <script src="../lang/footer-lang.js"></script>
 </body>
 
 </html>

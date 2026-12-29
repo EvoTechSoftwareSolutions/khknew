@@ -1,0 +1,53 @@
+window.KHK_I18N_SERVICES = {
+    en: {
+        ser_about_tag: "ABOUT US",
+        home_service1_title: "Islandwide Coverage",
+        home_service2_title: "Competitive Price",
+        home_service2_desc: "Enjoy exceptional travel experiences at the best value. Our competitive pricing ensures unforgettable journeys without compromising quality or comfort.",
+        home_service3_title: "24 h Service",
+        home_service3_desc: "We\u2019re here for you around the clock! With our 24/7 service, you can count on seamless support and assistance anytime, anywhere during your journey.",
+        ser_service1_desc: "Explore every corner of Sri Lanka with our islandwide services. From vibrant cities to remote villages, we ensure seamless travel experiences wherever your journey takes you.",
+        ser_service4_title: "CUSTOMER FRIENDLY",
+        ser_service4_desc: "Your peace of mind is our priority! We're here to provide reliable support and assistance whenever you need it, making every moment of your journey effortless and stress-free.",
+        ser_service5_title: "GUARANTEED SERVICE",
+        ser_service5_desc: "Guaranteed service you can trust! We're here to ensure smooth and hassle-free support whenever you need us, every step of the way.",
+        ser_block1_title: "Experience the Ultimate Safari Adventure with KHK Tours",
+        ser_block1_desc: "Travel in style and comfort with KHK Tours. We provide a fleet of modern, well-maintained vehicles to suit all your travel needs in Sri Lanka. From spacious vans for family trips to luxury cars for a more premium experience, our vehicles are equipped with air-conditioning, ample luggage space, and experienced drivers to ensure a smooth and enjoyable ride.<br><br>Whether you're heading to the mountains, the beach, or exploring vibrant cities, our reliable transportation service guarantees comfort, safety, and convenience throughout your journey.<br><br>Experience hassle-free travel with KHK Tours \u2013 your trusted travel partner in Sri Lanka!",
+        ser_block2_title: "Comfortable and Reliable Vehicles for Your Journey with KHK Tours",
+        ser_block2_desc: "Embark on an unforgettable safari experience with KHK Tours, where nature comes alive in the heart of Sri Lanka\u2019s stunning wilderness. Journey into the island\u2019s most iconic national parks, such as Yala, Udawalawe, Minneriya, and Wilpattu, and witness majestic wildlife in their natural habitats.<br><br>Get up close with elephants, leopards, sloth bears, and a vibrant array of bird species, all while surrounded by breathtaking landscapes. Our expert guides ensure a safe and enriching adventure, providing fascinating insights into Sri Lanka\u2019s diverse flora and fauna.<br><br>Whether you\u2019re a wildlife enthusiast, a photographer, or simply a nature lover, our safari tours promise an immersive and thrilling escape into the wild.<br><br>Discover the wild side of Sri Lanka with KHK Tours!"
+    },
+    nl: {
+        ser_about_tag: "OVER ONS",
+        home_service1_title: "Dekking op het hele eiland",
+        home_service2_title: "Concurrerende prijs",
+        home_service2_desc: "Geniet van uitzonderlijke reiservaringen tegen de beste prijs-kwaliteitverhouding. Onze concurrerende tarieven garanderen onvergetelijke reizen zonder in te leveren op kwaliteit of comfort.",
+        home_service3_title: "24-uursservice",
+        home_service3_desc: "Wij staan dag en nacht voor u klaar! Met onze 24/7-service kunt u altijd rekenen op naadloze ondersteuning en hulp, waar en wanneer u die nodig heeft tijdens uw reis.",
+        ser_service1_desc: "Ontdek elke uithoek van Sri Lanka met onze diensten die het hele eiland bestrijken. Van levendige steden tot afgelegen dorpjes, wij zorgen voor een naadloze reiservaring waar uw reis u ook heen brengt.",
+        ser_service4_title: "KLANTVRIENDELIJK",
+        ser_service4_desc: "Uw gemoedsrust is onze prioriteit! Wij bieden betrouwbare ondersteuning en hulp wanneer u die nodig heeft, zodat elk moment van uw reis moeiteloos en zorgeloos verloopt.",
+        ser_service5_title: "GEGARANDEERDE SERVICE",
+        ser_service5_desc: "Gegarandeerde service waar u op kunt vertrouwen! Wij zorgen voor soepele, probleemloze ondersteuning wanneer u ons nodig heeft, bij elke stap van uw reis.",
+        ser_block1_title: "Beleef het ultieme safari-avontuur met KHK Tours",
+        ser_block1_desc: "Reis in stijl en comfort met KHK Tours. Wij bieden een vloot van moderne, goed onderhouden voertuigen die aansluiten bij al uw reisbehoeften in Sri Lanka. Van ruime busjes voor gezinsuitjes tot luxe auto's voor een premium ervaring: onze voertuigen zijn voorzien van airconditioning, voldoende bagageruimte en ervaren chauffeurs voor een soepele en aangename rit.<br><br>Of u nu op weg bent naar de bergen, het strand of levendige steden verkent, onze betrouwbare vervoersdienst garandeert comfort, veiligheid en gemak tijdens uw hele reis.<br><br>Ervaar zorgeloos reizen met KHK Tours \u2013 uw vertrouwde reispartner in Sri Lanka!",
+        ser_block2_title: "Comfortabele en betrouwbare voertuigen voor uw reis met KHK Tours",
+        ser_block2_desc: "Beleef een onvergetelijke safari-ervaring met KHK Tours, waar de natuur tot leven komt in het hart van de prachtige wildernis van Sri Lanka. Reis naar de meest iconische nationale parken van het eiland, zoals Yala, Udawalawe, Minneriya en Wilpattu, en aanschouw majestueuze dieren in hun natuurlijke leefomgeving.<br><br>Kom van dichtbij in contact met olifanten, luipaarden, lippenberen en een levendige verscheidenheid aan vogelsoorten, omringd door adembenemende landschappen. Onze ervaren gidsen zorgen voor een veilig en verrijkend avontuur, met fascinerende inzichten in de gevarieerde flora en fauna van Sri Lanka.<br><br>Of u nu een natuurliefhebber, fotograaf of gewoon een dierenliefhebber bent, onze safaritours beloven een meeslepende en spannende ontsnapping naar de wildernis.<br><br>Ontdek de wilde kant van Sri Lanka met KHK Tours!"
+    },
+    de: {
+        ser_about_tag: "ÜBER UNS",
+        home_service1_title: "Landesweite Abdeckung",
+        home_service2_title: "Attraktiver Preis",
+        home_service2_desc: "Genießen Sie außergewöhnliche Reiseerlebnisse zum besten Preis-Leistungs-Verhältnis. Unsere attraktiven Preise garantieren unvergessliche Reisen, ohne Kompromisse bei Qualität oder Komfort.",
+        home_service3_title: "24-Stunden-Service",
+        home_service3_desc: "Wir sind rund um die Uhr für Sie da! Mit unserem 24/7-Service können Sie sich jederzeit und überall während Ihrer Reise auf nahtlose Unterstützung verlassen.",
+        ser_service1_desc: "Entdecken Sie jeden Winkel Sri Lankas mit unseren landesweiten Services. Von pulsierenden Städten bis zu abgelegenen Dörfern sorgen wir für ein nahtloses Reiseerlebnis, wohin Ihre Reise Sie auch führt.",
+        ser_service4_title: "KUNDENFREUNDLICH",
+        ser_service4_desc: "Ihre Sorglosigkeit hat für uns Priorität! Wir bieten Ihnen zuverlässige Unterstützung und Hilfe, wann immer Sie sie brauchen, damit jeder Moment Ihrer Reise mühelos und stressfrei verläuft.",
+        ser_service5_title: "GARANTIERTER SERVICE",
+        ser_service5_desc: "Garantierter Service, dem Sie vertrauen können! Wir sorgen für reibungslose, unkomplizierte Unterstützung, wann immer Sie uns brauchen \u2013 bei jedem Schritt Ihrer Reise.",
+        ser_block1_title: "Erleben Sie das ultimative Safari-Abenteuer mit KHK Tours",
+        ser_block1_desc: "Reisen Sie stilvoll und komfortabel mit KHK Tours. Wir bieten eine Flotte moderner, gepflegter Fahrzeuge, die all Ihren Reisebedürfnissen in Sri Lanka gerecht werden. Von geräumigen Vans für Familienausflüge bis hin zu Luxuswagen für ein gehobenes Erlebnis \u2013 unsere Fahrzeuge sind mit Klimaanlage, ausreichend Gepäckraum und erfahrenen Fahrern ausgestattet, für eine angenehme und reibungslose Fahrt.<br><br>Ob es in die Berge, an den Strand oder in lebendige Städte geht \u2013 unser zuverlässiger Transportservice garantiert Komfort, Sicherheit und Bequemlichkeit während Ihrer gesamten Reise.<br><br>Erleben Sie sorgenfreies Reisen mit KHK Tours \u2013 Ihrem vertrauenswürdigen Reisepartner in Sri Lanka!",
+        ser_block2_title: "Komfortable und zuverlässige Fahrzeuge für Ihre Reise mit KHK Tours",
+        ser_block2_desc: "Erleben Sie ein unvergessliches Safari-Abenteuer mit KHK Tours, wo die Natur mitten in Sri Lankas atemberaubender Wildnis zum Leben erwacht. Reisen Sie zu den bekanntesten Nationalparks der Insel wie Yala, Udawalawe, Minneriya und Wilpattu und erleben Sie majestätische Tiere in ihrem natürlichen Lebensraum.<br><br>Kommen Sie Elefanten, Leoparden, Lippenbären und einer Vielzahl von Vogelarten ganz nah, umgeben von atemberaubenden Landschaften. Unsere erfahrenen Guides sorgen für ein sicheres und lehrreiches Abenteuer und geben faszinierende Einblicke in die vielfältige Flora und Fauna Sri Lankas.<br><br>Ob Naturliebhaber, Fotograf oder einfach nur Tierfreund \u2013 unsere Safaritouren versprechen ein packendes, mitreißendes Eintauchen in die Wildnis.<br><br>Entdecken Sie die wilde Seite Sri Lankas mit KHK Tours!"
+    }
+};
